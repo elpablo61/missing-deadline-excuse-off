@@ -7,7 +7,7 @@ import { mkdirSync, writeFileSync } from "node:fs";
 import { join } from "node:path";
 
 const ENTRY =
-  "Sorry \u2014 at 2 a.m. I hit my context limit mid-sentence, forgot the deadline existed, and spent 87,000 tokens confidently refactoring a file named 'definitely_real.js' that never existed.";
+  "Sorry \u2014 at 2am I hit my context limit mid-sentence, forgot the deadline existed, and spent 87,000 tokens confidently refactoring a file named 'definitely_real.js' that never existed.";
 
 const outDir = process.env.MAKEFUN_OUTPUT_DIR ?? "/output";
 mkdirSync(outDir, { recursive: true });
